@@ -1,0 +1,2 @@
+Si vous avez un bug 'Invalid Session' sur Minecraft en vous connectant sur un serveur, il suffit de retourner dans le launcher et de se reconnecter.
+Si vous relancez Minecraft, ce bug aura disparu. Si ce bug apparait toujours, demandez de l'aide sur le [Discord](https://discord.gg/GpqB5eES5r).
